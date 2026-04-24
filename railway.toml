@@ -1,0 +1,10 @@
+[build]
+builder = "NIXPACKS"
+
+[env]
+NIXPACKS_NO_SECRETS = "1"
+DISABLE_SECRETS_MOUNT = "1"
+
+[deploy]
+startCommand = "python bot.py"
+restartPolicyType = "always"
